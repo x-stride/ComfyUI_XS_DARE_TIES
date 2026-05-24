@@ -1,0 +1,17 @@
+[project]
+name = "comfyui-xs-dare-ties"
+description = "ComfyUI custom nodes for SDXL checkpoint merging with weighted deltas, DARE dropout, TIES sign alignment, and bezier UNet block profiles."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+classifiers = [
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/x-stride/ComfyUI_XS_DARE_TIES"
+
+[tool.comfy]
+PublisherId = "x-stride"
+DisplayName = "ComfyUI XS DARE TIES"
+Icon = ""

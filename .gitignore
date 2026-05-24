@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.DS_Store
+Thumbs.db
+*.egg-info/
+.eggs/
+dist/
+build/
+*.log
+.vscode/
+.idea/
+.cursor/
