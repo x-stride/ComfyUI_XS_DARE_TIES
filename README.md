@@ -1,5 +1,9 @@
 # ComfyUI XS · DARE TIES
 
+![Dare Ties UNet Merge Administrator](examples/dare_ties_two_child_merge.png)
+
+*The Dare Ties UNet Merge Administrator — paperwork included.*
+
 SDXL-style checkpoint merging: weighted deltas, optional **DARE** / **TIES**, and bezier **profiles** over **21** UNet blocks (9 IN + 3 MID + 9 OUT).
 
 *Grab a drink — merging is rarely instant.*
@@ -10,7 +14,7 @@ SDXL-style checkpoint merging: weighted deltas, optional **DARE** / **TIES**, an
 2. Restart ComfyUI
 3. **Advanced → model_merging → dare_ties**
 
-**Example workflow:** drag `examples/dare_ties_two_child_merge.png` into ComfyUI (or load `examples/dare_ties_two_child_merge.json`), then set checkpoint names to your files.
+**Example workflow:** load `examples/dare_ties_two_child_merge.json`, then set checkpoint names to your files.
 
 ## Nodes
 
